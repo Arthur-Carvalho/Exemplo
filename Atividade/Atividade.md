@@ -26,3 +26,4 @@ QUESTÕES
 
 RESPOSTAS
 
+resposta 1 e as outras
